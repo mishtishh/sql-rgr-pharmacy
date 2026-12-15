@@ -61,7 +61,7 @@ Python 3.11 або новіший підтримуваний Python 3; PostgreSQ
 Перевірено: Python 3.11.2, PostgreSQL 19.0, Psycopg 3.3.2.
 Основна залежність: `psycopg[binary]==3.3.2`. ORM не використовується.
 
-У PowerShell у каталозі `rgr`:
+У PowerShell у корені репозиторію:
 
 ```powershell
 py -m venv .venv
